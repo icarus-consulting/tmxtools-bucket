@@ -2,7 +2,7 @@
     "version": "1.5.0",
     "description": "
 # PS-Tool zur Erstellung und zum Coupling von Schlauchpaketen
-### v1.5.0 (261123 - bpa):
+### v1.5.0 (261130 - bpa):
     Features/Improvements:
     - Es gibt jetzt Settings. Diese umfassen aktuell Name und Speicherpfad von Schlauchpaket und EP.
         Wird ein Schlauchpaket bzw. EP fehlerfrei erzeugt, werden die zugehoerigen Settings gespeichert.
